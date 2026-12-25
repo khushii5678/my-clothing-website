@@ -17,15 +17,24 @@ body {
   font-family: Arial, sans-serif;
 }
 
-.hero {
-  min-height: 100vh;
-  background:
-  linear-gradient(rgba(0,0,0,0.15),rgba(0,0,0,0.35)),
-  url("black.jpg");
-  background-size: cover;
-  background-position: center;
-  color: white;
-  position: relative;
+
+  .hero {
+    min-height: 100vh;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.15),
+        rgba(0,0,0,0.15)
+    ),
+    url("./black.jpg");
+
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+
+    color: white;
+    position: relative;
+  }
 }
 
 nav {
